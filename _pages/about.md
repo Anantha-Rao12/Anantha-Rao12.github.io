@@ -8,12 +8,16 @@ redirect_from:
 ---
 Hi, my name is Anantha. (*pronounced : uh-nun-thɑː*, *Kannada*: ಅನಂತ; meaning: *infinity*). 
 
-I am a Ph.D. candidate at <a href="https://umdphysics.umd.edu" target="_blank">UMD, College Park</a> 🐢 and a Graduate Research fellow at the <a href="https://quics.umd.edu/" target="_blank">Joint center for Quantum Information and Computer Science (QuICS)</a> ⚛️. I am fortunate to be advised by Prof. <a href="https://quics.umd.edu/people/michael-gullans" target="_blank">Michael Gullans</a>. I also closely work with Prof. <a href="https://www.nist.gov/people/justyna-zwolak" target="_blank">Justyna Zwolak</a> at NIST. Previously, I received my BS-MS (Physics) from <a href="https://www.iiserpune.ac.in/" target="_blank">IISER Pune</a>, India, working with Prof. <a href="http://www.iiserpune.ac.in/~santh/" target="_blank">M. S. Santhanam</a> and the IBM-Quantum Research team.   
+I am a Ph.D. candidate at <a href="https://umdphysics.umd.edu" target="_blank">UMD, College Park</a> 🐢 and a Graduate Research fellow at the <a href="https://quics.umd.edu/" target="_blank">Joint center for Quantum Information and Computer Science (QuICS)</a> ⚛️. I am fortunate to be advised by Prof. <a href="https://quics.umd.edu/people/michael-gullans" target="_blank">Michael Gullans</a>. I also closely work with Prof. <a href="https://www.nist.gov/people/justyna-zwolak" target="_blank">Justyna Zwolak</a> at NIST.
+Previously, I received my BS-MS (Physics) from <a href="https://www.iiserpune.ac.in/" target="_blank">IISER Pune</a>, India, working with Prof. <a href="http://www.iiserpune.ac.in/~santh/" target="_blank">M. S. Santhanam</a> and the IBM-Quantum Research team.   
 
 ## Recent News & Updates
 <div style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 15px; margin: 20px 0;">
 <h4 style="margin-top: 0; color: #007bff;">🎉 Latest News</h4>
 <ul style="margin-bottom: 0;">
+<li><strong>Sept '26:</strong> Accepted talk at Silicon Quantum electronics (2026) on non-markovian noise learning from RB experiments.</li>
+<li><strong>Jun '26:</strong> Starting as a QC research scientist intern at <a href="https://www.intel.com/content/www/us/en/research/quantum-computing.html" target="_blank">Intel</a>!</li>
+<li><strong>Jan '26:</strong> Preprint on Wigner-Friedel crossover in silicon interconnects is out on <a href="https://arxiv.org/abs/2601.05306" target="_blank">arXiv</a>!</li>
 <li><strong>Jan '26:</strong> Preprint on Wigner-Friedel crossover in silicon interconnects is out on <a href="https://arxiv.org/abs/2601.05306" target="_blank">arXiv</a>!</li>
 <li><strong>Dec '25:</strong> Preprint on Autonomous stabilization and noise spectroscopy of QD arrays is out on <a href="https://arxiv.org/abs/2512.24894" target="_blank">arXiv</a>!</li>
 <li><strong>Oct '25:</strong> Accepted talk at Silicon Quantum Electronics (SiQEW) 2025 on spin shuttling.</li>
