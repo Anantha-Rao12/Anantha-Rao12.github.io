@@ -15,9 +15,8 @@ Previously, I received my BS-MS (Physics) from <a href="https://www.iiserpune.ac
 <div style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 15px; margin: 20px 0;">
 <h4 style="margin-top: 0; color: #007bff;">🎉 Latest News</h4>
 <ul style="margin-bottom: 0;">
-<li><strong>Sept '26:</strong> Accepted talk at Silicon Quantum electronics (2026) on non-markovian noise learning from RB experiments.</li>
+<li><strong>Sept '26:</strong> Accepted talk at Silicon Quantum electronics (2026) in Incheon, Korea on non-markovian noise learning from RB experiments.</li>
 <li><strong>Jun '26:</strong> Starting as a QC research scientist intern at <a href="https://www.intel.com/content/www/us/en/research/quantum-computing.html" target="_blank">Intel</a>!</li>
-<li><strong>Jan '26:</strong> Preprint on Wigner-Friedel crossover in silicon interconnects is out on <a href="https://arxiv.org/abs/2601.05306" target="_blank">arXiv</a>!</li>
 <li><strong>Jan '26:</strong> Preprint on Wigner-Friedel crossover in silicon interconnects is out on <a href="https://arxiv.org/abs/2601.05306" target="_blank">arXiv</a>!</li>
 <li><strong>Dec '25:</strong> Preprint on Autonomous stabilization and noise spectroscopy of QD arrays is out on <a href="https://arxiv.org/abs/2512.24894" target="_blank">arXiv</a>!</li>
 <li><strong>Oct '25:</strong> Accepted talk at Silicon Quantum Electronics (SiQEW) 2025 on spin shuttling.</li>
