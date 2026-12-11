@@ -8,7 +8,7 @@ redirect_from:
 ---
 Hi, my name is Anantha. (*pronounced : uh-nun-thɑː*, *Kannada*: ಅನಂತ; meaning: *infinity*). 
 
-I am a Ph.D. candidate at <a href="https://umdphysics.umd.edu" target="_blank">UMD, College Park</a> 🐢 and a Graduate Research fellow at the <a href="https://quics.umd.edu/" target="_blank">Joint center for Quantum Information and Computer Science (QuICS)</a> ⚛️. I am fortunate to be advised by Prof. <a href="https://quics.umd.edu/people/michael-gullans" target="_blank">Michael Gullans</a>. I also closely work with Prof. <a href="https://www.nist.gov/people/justyna-zwolak" target="_blank">Justyna Zwolak</a> at NIST.
+I am currently a 4th-year Ph.D. candidate at <a href="https://umdphysics.umd.edu" target="_blank">UMD, College Park</a> 🐢 and a Graduate Research fellow at the <a href="https://quics.umd.edu/" target="_blank">Joint center for Quantum Information and Computer Science (QuICS)</a> ⚛️. I am fortunate to be advised by <a href="https://quics.umd.edu/people/michael-gullans" target="_blank">Michael Gullans</a>, and <a href="https://www.nist.gov/people/justyna-zwolak" target="_blank">Justyna Zwolak</a> at NIST.
 Previously, I received my BS-MS (Physics) from <a href="https://www.iiserpune.ac.in/" target="_blank">IISER Pune</a>, India, working with Prof. <a href="http://www.iiserpune.ac.in/~santh/" target="_blank">M. S. Santhanam</a> and the IBM-Quantum Research team.   
 
 ## Recent News & Updates
